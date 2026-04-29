@@ -1,0 +1,5 @@
+git remote add origin https://github.com/loladealice/grape-on-rack.git
+
+
+DOCKER_USERNAME = your-docker-username
+DOCKER_PASSWORD = your-access-token
